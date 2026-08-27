@@ -2,7 +2,7 @@ import axios, { AxiosError, type InternalAxiosRequestConfig, type AxiosResponse 
 import type { ApiErrorResponse } from '../types/contact';
 
 // ─── Axios instance ───────────────────────────────────────────────────────────
-const API_BASE_URL = 'http://34.14.207.163';
+const API_BASE_URL = '/api';
 
 const client = axios.create({
   baseURL: API_BASE_URL,
